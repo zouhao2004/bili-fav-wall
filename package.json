@@ -1,0 +1,19 @@
+{
+  "name": "bili-fav-wall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "把 B 站收藏夹摊开成一面大图墙：批量大图、视频预览、一键导出分享链接与合集大图。",
+  "keywords": ["bilibili", "favorites", "gallery", "canvas", "node"],
+  "author": "zouhao2004",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zouhao2004/bili-fav-wall"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
