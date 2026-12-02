@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1280px;height:640px;overflow:hidden}
+  body{
+    background:#0a0c11;color:#e9ecf3;position:relative;
+    font-family:"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;
+  }
+  .glow-a{position:absolute;left:-160px;top:-220px;width:720px;height:720px;border-radius:50%;
+    background:radial-gradient(circle,rgba(251,114,153,.32),transparent 62%);filter:blur(8px)}
+  .glow-b{position:absolute;right:-180px;bottom:-260px;width:760px;height:760px;border-radius:50%;
+    background:radial-gradient(circle,rgba(0,174,236,.22),transparent 62%);filter:blur(8px)}
+  .grid{position:absolute;inset:0;opacity:.5;
+    background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                      linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+    background-size:64px 64px;
+    mask-image:radial-gradient(circle at 30% 40%,#000 40%,transparent 78%)}
+  .wrap{position:relative;display:flex;height:100%;padding:64px 56px 56px}
+  .left{width:600px;flex:none;display:flex;flex-direction:column;justify-content:center;z-index:2}
+  .brand{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+  .logo{width:46px;height:46px;border-radius:13px;background:linear-gradient(140deg,#fb7299,#ff9fba);
+    display:grid;place-items:center;box-shadow:0 10px 26px rgba(251,114,153,.45)}
+  .logo svg{width:22px;height:22px}
+  .brand .en{font-size:12px;letter-spacing:4px;color:rgba(255,255,255,.42);font-weight:600}
+  h1{font-size:62px;line-height:1.06;font-weight:800;letter-spacing:-1px}
+  h1 em{font-style:normal;background:linear-gradient(120deg,#fb7299,#ffb0c9 60%,#ffd9e4);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .desc{margin-top:22px;font-size:17px;line-height:1.85;color:rgba(233,236,243,.72);letter-spacing:.2px}
+  .chips{display:flex;gap:9px;margin-top:26px;flex-wrap:wrap}
+  .chip{padding:7px 14px;border-radius:999px;font-size:13px;color:#ffd9e4;
+    border:1px solid rgba(251,114,153,.34);background:rgba(251,114,153,.1)}
+  .chip.c2{color:#bfefff;border-color:rgba(0,174,236,.32);background:rgba(0,174,236,.1)}
+  .meta{margin-top:auto;padding-top:34px;display:flex;gap:26px;font-size:12.5px;color:rgba(233,236,243,.45)}
+  .meta b{color:rgba(233,236,243,.8);font-weight:600}
+  .right{flex:1;position:relative;z-index:2;display:flex;align-items:center;justify-content:flex-end}
+  .shot{
+    width:536px;border-radius:15px;overflow:hidden;
+    transform:perspective(1500px) rotateY(-7deg) rotateZ(-1deg);
+    transform-origin:right center;
+    box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.1);background:#11141b;
+  }
+  .shot img{width:100%;display:block}
+  .badge{position:absolute;right:44px;bottom:44px;padding:9px 16px;border-radius:12px;
+    background:rgba(17,20,27,.92);border:1px solid rgba(255,255,255,.12);
+    font-size:12.5px;color:rgba(233,236,243,.72);box-shadow:0 12px 30px rgba(0,0,0,.5);z-index:3}
+  .badge b{color:#ffd9e4}
+</style>
+</head>
+<body>
+  <div class="glow-a"></div>
+  <div class="glow-b"></div>
+  <div class="grid"></div>
+
+  <div class="wrap">
+    <div class="left">
+      <div class="brand">
+        <div class="logo"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5l11 7-11 7V5z" fill="#fff"/></svg></div>
+        <div class="en">B I L I &nbsp; F A V &nbsp; W A L L</div>
+      </div>
+
+      <h1>把收藏夹<br><em>摊开成一面墙</em></h1>
+
+      <div class="desc">
+        读取你的 B 站收藏夹，按自定义行列批量铺大图，<br>
+        点开即用官方播放器预览，勾选后一键导出分享链接。
+      </div>
+
+      <div class="chips">
+        <span class="chip">1–8 列 · 1–6 行</span>
+        <span class="chip">视频内嵌预览</span>
+        <span class="chip c2">合集大图 PNG</span>
+        <span class="chip c2">TXT / CSV 导出</span>
+      </div>
+
+      <div class="meta">
+        <span><b>Node.js</b> 本地运行</span>
+        <span><b>零依赖</b> 无需 npm install</span>
+        <span><b>数据</b> 不出本机</span>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="shot"><img src="../screenshots/02-grid-8x5.png" alt=""></div>
+      <div class="badge">收藏夹 <b>ml1426742484</b> · 28 个视频 · 8×5 大图</div>
+    </div>
+  </div>
+</body>
+</html>
